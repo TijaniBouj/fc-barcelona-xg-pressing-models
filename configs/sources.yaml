@@ -1,0 +1,20 @@
+# Pinned open-data sources. Every download is made against a fixed commit so results are reproducible.
+
+statsbomb:
+  # StatsBomb open data (repository now lives at hudl/open-data). Free for non-commercial use;
+  # credit "Data: StatsBomb (Hudl)" and follow the user agreement in the repository.
+  repo: hudl/open-data
+  commit: 4b73468fc5b0f1950f9f66fada70ad3a4f9327cb   # master on 2026-09-07
+  # Women's competitions are excluded from the men's xG training pool.
+  womens_competitions: [37, 49, 72, 53, 135, 182, 131]
+  barca_team_name: Barcelona
+  barca_test_season: {competition_id: 11, season_id: 90}   # La Liga 2020/21, all 35 matches have 360 data
+
+skillcorner:
+  # Original SkillCorner open-data release (2019/20, 9 matches). Removed from master later, so pin the commit.
+  # Credit "Data: SkillCorner".
+  repo: SkillCorner/opendata
+  commit: 1b99d401ddc82e366c5c20d6860878668fd5858f
+  matches:
+    - {skillcorner_id: 2841, statsbomb_id: 303596, date: "2019-12-18", label: "Barcelona 0-0 Real Madrid", barca_coach: "Valverde"}
+    - {skillcorner_id: 3442, statsbomb_id: 303470, date: "2020-03-01", label: "Real Madrid 2-0 Barcelona", barca_coach: "Setien"}

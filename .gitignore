@@ -1,0 +1,10 @@
+.venv/
+data/
+models/*.pkl
+models/*.pt
+models/*.parquet
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
